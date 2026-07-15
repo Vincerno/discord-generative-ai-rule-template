@@ -64,4 +64,4 @@ CREDITS:
 ```
 
 
-Feel free to give feedback or suggest anything that could be added to the lists!
+## Feel free to use it, adapt it for your own community, or suggest anything that could be added or improved. 💛
